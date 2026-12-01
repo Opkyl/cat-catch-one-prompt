@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Cat Catch — one prompt, one game</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #1b2a4a; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; width: 100vw; height: 100vh; object-fit: contain; background: #87c5eb; touch-action: none; }
+  #hint { position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+    font: 600 13px/1.4 system-ui, -apple-system, sans-serif; color: rgba(255,255,255,.75);
+    background: rgba(0,0,0,.25); padding: 4px 12px; border-radius: 999px; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
+<div id="hint">← → / A D / mouse / touch to move &nbsp;·&nbsp; catch fish, dodge bombs</div>
+<script src="game.js"></script>
+</body>
+</html>
